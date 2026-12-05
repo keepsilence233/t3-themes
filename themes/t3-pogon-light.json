@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "name": "Pogon Light",
+  "appearance": "light",
+  "canvas": "#ffffff",
+  "accent": "#0090ff",
+  "colors": {
+    "canvas": "#ffffff",
+    "accent": "#0090ff"
+  }
+}
